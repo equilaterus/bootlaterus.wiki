@@ -1,6 +1,6 @@
 ## Side navbars
 
-bootlaterus has built-in support for side navbars without needing to writer additional javascript code.
+bootlaterus has built-in support for side navbars without any additional javascript code.
 
 * Support for either left or right navbars.
 * Support for responsive collapsing of sidebars.
