@@ -26,13 +26,13 @@
 * To build and run the project in a synchronized browser with hot-reload, run this command:
 
     ```
-    grunt
+    npm start
     ```
 
 * If you want to generate only the output files (*dist/* folder) without running the server, run this command:
 
     ```
-    grunt build
+    npm run build
     ```
 
 ## Important
