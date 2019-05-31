@@ -8,7 +8,7 @@ bootlaterus has built-in support for side navbars without any additional javascr
 * Support to add a margin for contents when the sidebar is visible.
 * Compatible with bootstrap color utilities and base navbars.
 
-> By default *Side Navbar Replacer* has a fixed height (56px by default), if you want to change that value, in your custom *CSS* or *in-line style* set a different value for both **.navbar-side-replacer -> height** and  **.navbar-side -> top**. *Note*: This limitation is to avoid using javascript while keeping a relatively good looking responsive behavior for the side navbars.
+> *Side Navbar Replacer* has a fixed height (56px by default), if you want to change that value, in your custom *CSS* or *in-line style* set a different value for both **.navbar-side-replacer -> height** and  **.navbar-side -> top**. *Note*: This limitation is to avoid using javascript while keeping a relatively good looking responsive behavior for the side navbars.
 
 JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/4/)
 
