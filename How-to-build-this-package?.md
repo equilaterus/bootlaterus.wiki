@@ -37,4 +37,6 @@
 
 ## Important
 
-Always be sure to modify the files located at **src/** and not at **dist/**, when building files located at **dist/** will be overwritten.
+* Always be sure to modify the files located at **src/** and not at **dist/**, when building files located at **dist/** will be overwritten.
+
+* Hot Reloading does not support adding *new themes* on the fly, so if you create additional themes (files under */src/scss/_themes* folder)you'll need to restart the server in order to see them properly.
