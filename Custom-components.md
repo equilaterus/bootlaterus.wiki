@@ -27,3 +27,14 @@ Cards and other UI components are easier to implement as interactive elements.
 * We still recommend: 
   * When cards have a button-link: Use [Stretched Link](https://getbootstrap.com/docs/4.3/utilities/stretched-link/)
   * When link is for the full card: Use [Text-reset](https://getbootstrap.com/docs/4.3/utilities/text/#reset-color)
+
+## Aspect Ratio Utilities
+
+We've added some CSS Classes to define Aspect Ratio (**.ar-** classes) of a given element.
+
+* **.ar-16-10** (16/10 aspect ratio)
+* **.ar-16-9** (16/9 aspect ratio)
+* **.ar-4-3** (4/3 aspect ratio)
+* **.ar-3-2** (3/2 aspect ratio)
+* **.ar-8-5** (8/5 aspect ratio)
+
