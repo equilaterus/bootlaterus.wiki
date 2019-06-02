@@ -10,7 +10,7 @@ bootlaterus has built-in support for side navbars without any additional javascr
 
 > *Side Navbar Replacer* has a fixed height (56px by default), if you want to change that value, in your custom *CSS* or *in-line style* set a different value for both **.navbar-side-replacer -> height** and  **.navbar-side -> top**. *Note*: This limitation is to avoid using javascript while keeping a relatively good looking responsive behavior for the side navbars.
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/7/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/15/)
 
 ## Aspect Ratio Utilities
 
@@ -34,13 +34,13 @@ Bootlaterus includes extended classes to create carousels that look great with i
   * **.carousel-8-5**
 * Instead of adding images to *carousel-items*, add a div with the class **.carousel-content** and define a background image for it (by using an *in-line style* -recommended- or by creating additional *css classes*).
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/7/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/15/)
 
 ## Backgrounds
 
 Add a beautiful background to your website.
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/7/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/15/)
 
 
 ## Interactables
@@ -51,4 +51,18 @@ Cards and other UI components are easier to implement as interactive elements.
 * We still recommend: 
   * When cards have a button-link: Use [Stretched Link](https://getbootstrap.com/docs/4.3/utilities/stretched-link/)
   * When link is for the full card: Use [Text-reset](https://getbootstrap.com/docs/4.3/utilities/text/#reset-color)
+
+## Additional colors
+
+Bootlaterus has additional classes to add shadows and alpha-colors to your components:
+
+*  .light-alpha-lo
+*  .light-alpha-med
+*  .light-alpha-hi
+*  .dark-alpha-low
+*  .dark-alpha-med
+*  .dark-alpha-hi
+*  .shadow-low 
+*  .shadow-med 
+*  .shadow-hi  
 
