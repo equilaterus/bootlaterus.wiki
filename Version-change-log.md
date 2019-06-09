@@ -1,8 +1,31 @@
+## Bootlaterus 0.1.3
+
+* Added theme using default bootstrap styles.
+* Fixing css filenames.
+
+## Bootlaterus 0.1.2
+
+* Fixing side navbar z-index bug.
+
+## Bootlaterus 0.1.1
+
+* Added classes to support dark dropdowns.
+
+## Alpha v0.1.0
+
+* Fixing bug that hides last element of a left navbar on responsive mode.
+* Adding extended carousel.
+* Multiple themes supported!
+* Added Light theme.
+* Added theme variations with and without fonts.
+* Preview of multiple themes enabled.
+* Other improvements and refactorings
+
 ## v0.0.2
 
 * Fixing *npm* release.
 
 
-## v0.0.1
+## Pre-alpha v0.0.1
 
 Initial release.
