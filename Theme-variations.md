@@ -1,5 +1,7 @@
 Bootlaterus includes out-of-the-box different theme variations.
 
+![](https://images.unsplash.com/photo-1497531551184-06b252e1bee1?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1267&q=80)
+
 ## Default theme
 
 Gray theme optimized for general use.
