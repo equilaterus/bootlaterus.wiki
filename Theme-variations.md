@@ -1,6 +1,5 @@
 Bootlaterus includes out-of-the-box different theme variations.
 
-
 ## Default theme
 
 Gray theme optimized for general use.
@@ -14,6 +13,15 @@ Gray theme optimized for general use.
   ```xml
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootlaterus@latest/dist/css/bootlaterus.min.css" crossorigin="anonymous">
   ```
+
+## Default Bootstrap 
+
+Use a default *Bootstrap Theme* plus all **Bootlaterus** extended components:
+
+```xml
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootlaterus@latest/dist/css/bootlaterus-default-bootstrap.min.css" crossorigin="anonymous">
+```
+
 
 ## Light theme
 
@@ -52,3 +60,9 @@ Theme optimized for wikis and documentation-repos.
   ```xml
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootlaterus@latest/dist/css/bootlaterus-docs-light.min.css" crossorigin="anonymous">
   ```
+
+* Default Bootstrap style:
+  ```xml
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootlaterus@latest/dist/css/bootlaterus-docs-default-bootstrap.min.css" crossorigin="anonymous">
+  ```
+ 
