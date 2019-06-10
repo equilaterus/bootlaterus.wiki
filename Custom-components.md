@@ -1,3 +1,5 @@
+![](https://images.unsplash.com/photo-1520038410233-7141be7e6f97?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1353&q=80)
+
 ## Side navbars
 
 bootlaterus has built-in support for side navbars without any additional javascript code.
