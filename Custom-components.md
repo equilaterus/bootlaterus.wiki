@@ -14,7 +14,7 @@ bootlaterus has built-in support for side navbars without any additional javascr
 
 > *Side Navbar Replacer* has a fixed height (56px by default), if you want to change that value, in your custom *CSS* or *in-line style* set a different value for both **.navbar-side-replacer -> height** and  **.navbar-side -> top**. *Note*: This limitation is to avoid using javascript while keeping a relatively good looking responsive behavior for the side navbars.
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/20/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
 ## Aspect Ratio Utilities
 
@@ -38,13 +38,13 @@ Bootlaterus includes extended classes to create carousels that look great with i
   * **.carousel-8-5**
 * Instead of adding images to *carousel-items*, add a div with the class **.carousel-content** and define a background image for it (by using an *in-line style* -recommended- or by creating additional *css classes*).
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/20/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
 ## Backgrounds
 
 Add a beautiful background to your website.
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/20/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
 
 ## Interactables
@@ -76,4 +76,4 @@ Add .dropdown-dark to a dropdown.
 
 * .dropdown .dropdown-dark
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/20/)
+JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
