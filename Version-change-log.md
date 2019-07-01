@@ -1,3 +1,11 @@
+## Bootlaterus 0.1.4
+
+* Fixing XML syntax high-lightning.
+* Removing main-container because it was hardly reusable.
+* Updating examples.
+* Cleaning up JS code.
+* Minor changes.
+
 ## Bootlaterus 0.1.3
 
 * Added theme using default bootstrap styles.
