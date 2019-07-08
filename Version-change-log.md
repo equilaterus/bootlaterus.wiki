@@ -1,3 +1,7 @@
+## Bootlaterus 0.1.5
+
+* Fixing colors for code-comments.
+
 ## Bootlaterus 0.1.4
 
 * Fixing XML syntax high-lightning.
