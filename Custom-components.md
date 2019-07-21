@@ -46,6 +46,9 @@ Add a beautiful background to your website.
 
 JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
+## Fonts
+
+Use **.font-h** to use *heading's* font on your components.
 
 ## Interactables
 
@@ -60,15 +63,15 @@ Cards and other UI components are easier to implement as interactive elements.
 
 Bootlaterus has additional classes to add shadows and alpha-colors to your components:
 
-*  .light-alpha-lo
-*  .light-alpha-med
-*  .light-alpha-hi
-*  .dark-alpha-low
-*  .dark-alpha-med
-*  .dark-alpha-hi
-*  .shadow-low 
-*  .shadow-med 
-*  .shadow-hi  
+*  .light-alpha-1
+*  .light-alpha-2
+*  .light-alpha-3
+*  .dark-alpha-1
+*  .dark-alpha-2
+*  .dark-alpha-3
+*  .shadow-1
+*  .shadow-2
+*  .shadow-3
 
 ## Dark dropdowns
 
