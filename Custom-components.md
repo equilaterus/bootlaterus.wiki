@@ -59,19 +59,25 @@ Cards and other UI components are easier to implement as interactive elements.
   * When cards have a button-link: Use [Stretched Link](https://getbootstrap.com/docs/4.3/utilities/stretched-link/)
   * When link is for the full card: Use [Text-reset](https://getbootstrap.com/docs/4.3/utilities/text/#reset-color)
 
+## Shadows
+
+Use **.shadow** class to add a *box-shadow* to your components.
+
 ## Additional colors
 
 Bootlaterus has additional classes to add shadows and alpha-colors to your components:
 
-*  .light-alpha-1
-*  .light-alpha-2
-*  .light-alpha-3
-*  .dark-alpha-1
-*  .dark-alpha-2
-*  .dark-alpha-3
-*  .shadow-1
-*  .shadow-2
-*  .shadow-3
+*  .bg-light-alpha-1
+*  .bg-light-alpha-2
+*  .bg-light-alpha-3
+*  .bg-dark-alpha-1
+*  .bg-dark-alpha-2
+*  .bg-dark-alpha-3
+*  .bg-shadow-1
+*  .bg-shadow-2
+*  .bg-shadow-3
+
+Those classes also work for texts using **.text-** instead of **.bg-**, for example **.bg-light-alpha-1**.
 
 ## Dark dropdowns
 
