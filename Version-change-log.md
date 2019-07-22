@@ -1,7 +1,7 @@
 ## Bootlaterus 0.2.0 (WIP)
 
 * Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
-* Added **.font-h** to use headings font on any component.
+* Added **.h-font** to use headings font on any component.
 
 ## Bootlaterus 0.1.5
 
