@@ -48,7 +48,7 @@ JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
 ## Fonts
 
-Use **.font-h** to use *heading's* font on your components.
+Use **.h-font** to use *heading's* font on your components.
 
 ## Interactables
 
