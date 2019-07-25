@@ -8,6 +8,7 @@
 * Adding custom bg-gradients.
 * Adding color filters.
 * Updated backgrounds classes.
+* Additional colors to use for buttons and any other Bootstrap component.
 
 ## Bootlaterus 0.1.5
 
