@@ -1,14 +1,17 @@
 ## Bootlaterus 0.2.0 (WIP)
 
-* Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
-* Added **.h-font** to use headings font on any component.
 * New home page (WIP).
 * New styles for all themes (WIP).
+* Added **.h-font** to use headings font on any component.
 * Updated fonts.
-* Adding custom bg-gradients.
-* Adding color filters.
 * Updated backgrounds classes.
-* Additional colors to use for buttons and any other Bootstrap component.
+* Adding color filter.
+* Adding custom bg-gradients.
+* Enabled [bg gradients](https://getbootstrap.com/docs/4.3/utilities/colors/#background-gradient)
+* Added *primary-alt* and *secondary-alt* colors.
+* Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
+* [Additional colors](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors) only work with background or text classes, excluding for example buttons, to reduce output file size.
+* File size reduced from 217 KB to 159 KB (approximately).
 
 ## Bootlaterus 0.1.5
 
