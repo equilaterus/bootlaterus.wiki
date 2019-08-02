@@ -5,13 +5,18 @@
 * Added **.h-font** to use headings font on any component.
 * Updated fonts.
 * Updated backgrounds classes.
-* Adding color filter.
-* Adding custom bg-gradients.
+* Added color filters.
+* Added radial filters.
+* Added custom bg-gradients.
 * Enabled [bg gradients](https://getbootstrap.com/docs/4.3/utilities/colors/#background-gradient)
 * Added *primary-alt* and *secondary-alt* colors.
 * Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
 * [Additional colors](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors) only work with background or text classes, excluding for example buttons, to reduce output file size.
 * File size reduced from 217 KB to 159 KB (approximately).
+* Fixed hot reloading when developing with Bootlaterus.
+* Updated syntax-hl units to rem.
+* Updated box-shadows to rem.
+
 
 ## Bootlaterus 0.1.5
 
