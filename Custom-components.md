@@ -79,7 +79,17 @@ Bootlaterus has additional classes to add shadows and alpha-colors to your compo
 *  .bg-shadow-2
 *  .bg-shadow-3
 
-Those classes also work for texts using **.text-** instead of **.bg-**, for example **.bg-light-alpha-1**.
+Those classes also work for texts using **.text-** instead of **.bg-**, for example **.text-light-alpha-1**.
+
+## Color filters
+
+Add beautifull gradients as color filters to your images: [Sample](https://equilaterus.github.io/bootlaterus/samples/docs-template.html)
+
+* .color-filter-pink-blue
+* .color-filter-green-teal
+* .color-filter-cyan-blue
+* .color-filter-red-orange
+* .color-filter-indigo-teal
 
 ## Dark dropdowns
 
