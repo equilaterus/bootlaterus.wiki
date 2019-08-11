@@ -16,6 +16,10 @@
 * Fixed hot reloading when developing with Bootlaterus.
 * Updated syntax-hl units to rem.
 * Updated box-shadows to rem.
+* Added .text-shadow class
+* Added absolute positioning helpers (.h-center, .v-center, .hv-center)-
+* Fixing dropdown dark bg colors.
+* Added Karma as test runner.
 
 
 ## Bootlaterus 0.1.5
