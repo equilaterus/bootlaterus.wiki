@@ -5,10 +5,9 @@
 * Added **.h-font** to use headings font on any component.
 * Updated fonts.
 * Updated backgrounds classes.
-* Added color filters.
+* Added color filters and backgounds from them.
 * Added radial filters.
 * Added custom bg-gradients.
-* Enabled [bg gradients](https://getbootstrap.com/docs/4.3/utilities/colors/#background-gradient)
 * Added *primary-alt* and *secondary-alt* colors.
 * Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
 * [Additional colors](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors) only work with background or text classes, excluding for example buttons, to reduce output file size.
@@ -20,6 +19,9 @@
 * Added absolute positioning helpers (.h-center, .v-center, .hv-center)-
 * Fixing dropdown dark bg colors.
 * Added Karma as test runner.
+* Added full height classes (.vh-full and .min-vh-full) and navbar default height (.navbar-default-height).
+* Fixed utilities/mixins folder structure 
+* Ignored html samples from NPM release, reducing download file size.
 
 
 ## Bootlaterus 0.1.5
