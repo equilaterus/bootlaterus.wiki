@@ -127,7 +127,7 @@ Add beautifull gradients as color filters to your images: [Sample](https://equil
 
 ### Variants
 
-* **.cf .cf-**: Color filters to bu used directly with images.
+* **.cf .cf-**: Color filters to be used directly with images.
 * **.bg-cf**: Color filters as background.
 * **.bg-**: Gradient without transparency.
 
