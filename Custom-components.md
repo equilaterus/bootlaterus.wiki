@@ -18,6 +18,28 @@ bootlaterus has built-in support for side navbars without any additional javascr
 
 JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
+## Positioning Utilities
+
+* .h-center
+* .v-center
+* .hv-center
+* .to-bottom
+* .to-top
+* .to-left
+* .to-right
+
+## Sizing utils
+
+* .navbar-default-height
+* .vh-full
+* .min-vh-full
+* .vh-75
+* .vh-50
+* .vh-25
+* .min-vh-75
+* .min-vh-50
+* .min-vh-25
+
 ## Aspect Ratio Utilities
 
 We've added some CSS Classes to define Aspect Ratio (**.ar-** classes) of a given element.
@@ -46,17 +68,31 @@ JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
 
 Add a beautiful background to your website.
 
-JSFiddle full sample: [open](https://jsfiddle.net/dacanizares/vLew478t/22/)
+* .background
+* .background .background-fixed
+* .background .background-fixed-full
 
 ## Fonts
 
 Use **.h-font** to use *heading's* font on your components.
+
+* .h-border-bottom
+* .h1-font-size
+* .h2-font-size
+* .h3-font-size
+* .h4-font-size
+* .h5-font-size
+* .h6-font-size
+* .text-small
+* .text-small-contents
+* .text-shadow
 
 ## Interactables
 
 Cards and other UI components are easier to implement as interactive elements.
 
 * **.interactable** class will add hover shadows and transitions.
+* **.hover-animate-cf** will animate color filter gradients (*.cf-*).
 * We still recommend: 
   * When cards have a button-link: Use [Stretched Link](https://getbootstrap.com/docs/4.3/utilities/stretched-link/)
   * When link is for the full card: Use [Text-reset](https://getbootstrap.com/docs/4.3/utilities/text/#reset-color)
@@ -79,17 +115,27 @@ Bootlaterus has additional classes to add shadows and alpha-colors to your compo
 *  .bg-shadow-2
 *  .bg-shadow-3
 
-Those classes also work for texts using **.text-** instead of **.bg-**, for example **.text-light-alpha-1**.
-
 ## Color filters
 
 Add beautifull gradients as color filters to your images: [Sample](https://equilaterus.github.io/bootlaterus/samples/docs-template.html)
 
-* .color-filter-pink-blue
-* .color-filter-green-teal
-* .color-filter-cyan-blue
-* .color-filter-red-orange
-* .color-filter-indigo-teal
+* .bg-cf-pink-blue
+* .bg-cf-green-teal
+* .bg-cf-cyan-blue
+* .bg-cf-red-orange
+* .bg-cf-indigo-teal
+
+### Variants
+
+* **.cf .cf-**: Color filters to bu used directly with images.
+* **.bg-cf**: Color filters as background.
+* **.bg-**: Gradient without transparency.
+
+## Radial color filters 
+
+* .bg-cf-radial-{any color}
+* .bg-cf-radial-transparent
+
 
 ## Dark dropdowns
 
