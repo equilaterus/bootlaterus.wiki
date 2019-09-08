@@ -4,6 +4,7 @@
 * New styles for all themes (WIP).
 * Added **.h-font** to use headings font on any component.
 * Updated fonts.
+* Restored default font sizes to be compatible with Vanilla Bootstrap.
 * Updated backgrounds classes.
 * Added color filters and backgounds from them.
 * Added radial filters.
@@ -20,8 +21,12 @@
 * Fixing dropdown dark bg colors.
 * Added Karma as test runner.
 * Added full height classes (.vh-full and .min-vh-full) and navbar default height (.navbar-default-height).
+* Added .vh-25, 50 and 75.
 * Fixed utilities/mixins folder structure 
 * Ignored html samples from NPM release, reducing download file size.
+* Removed other colors from text- variants, reducing file size.
+* Added option for fixed and fixed-full backgrounds.
+* JS minification tasks.
 
 
 ## Bootlaterus 0.1.5
