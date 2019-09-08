@@ -11,7 +11,7 @@
 * Added custom bg-gradients.
 * Added *primary-alt* and *secondary-alt* colors.
 * Renamed [custom colors classes](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors).
-* [Additional colors](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors) only work with background or text classes, excluding for example buttons, to reduce output file size.
+* [Additional colors](https://github.com/equilaterus/bootlaterus/wiki/Custom-components#additional-colors) only work with background classes, excluding for example buttons and text- classes, to reduce output file size.
 * File size reduced from 217 KB to 159 KB (approximately).
 * Fixed hot reloading when developing with Bootlaterus.
 * Updated syntax-hl units to rem.
@@ -24,7 +24,6 @@
 * Added .vh-25, 50 and 75.
 * Fixed utilities/mixins folder structure 
 * Ignored html samples from NPM release, reducing download file size.
-* Removed other colors from text- variants, reducing file size.
 * Added option for fixed and fixed-full backgrounds.
 * JS minification tasks.
 
