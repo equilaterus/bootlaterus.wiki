@@ -3,6 +3,7 @@
 * New home page (WIP).
 * New styles for all themes (WIP).
 * Added **.h-font** to use headings font on any component.
+* Added font size utils .h1-font-size, .h2-font-size, etc.
 * Updated fonts.
 * Restored default font sizes to be compatible with Vanilla Bootstrap.
 * Updated backgrounds classes.
