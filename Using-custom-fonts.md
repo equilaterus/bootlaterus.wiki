@@ -13,13 +13,13 @@ To use custom fonts include a [version of the Bootlaterus](https://github.com/eq
     --font-family-monospace: "Prompt", SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important; 
   }
 
-  .navbar, h1, h2, h3, h4, h5, h6  {
+  .navbar, h1, h2, h3, h4, h5, h6, .h-font {
     font-family: 'Prompt' !important;
     font-weight: bold;
     text-transform: uppercase;
   }
   ```
 
-* Customize with your own fonts (Note: just replace "Prompt", it is important to left fallback fonts).
+* Customize with your own fonts and styles (Note: just replace "Prompt", it is important to left fallback fonts).
 
 * Include the CSS file in your website.
