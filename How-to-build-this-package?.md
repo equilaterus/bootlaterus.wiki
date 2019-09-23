@@ -1,6 +1,6 @@
 * [Clone the repo and open it on VS Code](https://github.com/equilaterus/wikilaterus/wiki/Cloning-a-repo-on-Github).
 
-* Install npm by downloading [nodejs](https://nodejs.org/en/).
+* Install [nodejs](https://nodejs.org/en/).
 
 ## Windows
 
@@ -28,6 +28,8 @@
     ```
     npm start
     ```
+
+  *Note*: NPM release may not display anything as it only includes SASS/CSS files.
 
 * If you want to generate only the output files (*dist/* folder) without running the server, run this command:
 
