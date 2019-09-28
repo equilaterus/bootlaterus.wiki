@@ -29,7 +29,7 @@
     npm start
     ```
 
-  *Note*: NPM release may not display anything as it only includes SASS/CSS files.
+  *Note*: **NPM release** may NOT display anything as it only includes SASS/CSS files.
 
 * If you want to generate only the output files (*dist/* folder) without running the server, run this command:
 
