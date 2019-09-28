@@ -1,6 +1,6 @@
-## Bootlaterus 0.2.0 (WIP)
+## Bootlaterus 0.2.0
 
-* Side navbar improvements: removed fixed height and improved responsive behavior.
+* Side navbar simplified!
 * New home page (WIP).
 * New styles for all themes (WIP).
 * Added **.h-font** to use headings font on any component.
