@@ -1,8 +1,7 @@
 ## Bootlaterus 0.2.0
 
 * Side navbar simplified!
-* New home page (WIP).
-* New styles for all themes (WIP).
+* New home page.
 * Added **.h-font** to use headings font on any component.
 * Added font size utils .h1-font-size, .h2-font-size, etc.
 * Updated fonts.
