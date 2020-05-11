@@ -1,3 +1,9 @@
+## Bootlaterus 1.0.0
+
+* Updated to bootstrap 4.4.
+* Fixed customization fonts FAQ.
+* Added sample React Side-Navbar.
+
 ## Bootlaterus 0.2.0
 
 * Side navbar simplified!
