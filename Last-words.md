@@ -1,4 +1,4 @@
-As of February 2021, this project is ending it's no being longer updated (aside from some minor fixes).
+As of February 2021, this project is not being updated anymore (aside from some minor fixes).
 
 For future maintainers: If the builds from Travis.org are broken, just follow this guide to update them to Travis.com: http://equilaterus.com/wikilaterus/wiki/Deployments-NPM.html
 
